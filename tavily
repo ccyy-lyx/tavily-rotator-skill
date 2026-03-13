@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+# Entrypoint wrapper for this skill.
+# Executes the Python script using the system Python 3.
+
+DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+exec python3 "$DIR/scripts/tavily_rotator.py" "$@"
